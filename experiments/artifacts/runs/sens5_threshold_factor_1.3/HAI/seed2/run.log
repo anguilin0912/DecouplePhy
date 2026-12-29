@@ -1,0 +1,107 @@
+
+$ ipal-iids --log info --config /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test1.state.gz --output /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/test1.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797510016.9951506
+INFO:ipal-iids:Training of Any combiner ended at 1797510016.9951687 (1.811981201171875e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 37.9754 秒
+   └─ 平均单步推理极速         : 0.8791 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test2.state.gz --output /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/test2.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797510070.4578056
+INFO:ipal-iids:Training of Any combiner ended at 1797510070.4578304 (2.47955322265625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 109.7580 秒
+   └─ 平均单步推理极速         : 0.9239 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test3.state.gz --output /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/test3.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797510219.0935278
+INFO:ipal-iids:Training of Any combiner ended at 1797510219.093546 (1.811981201171875e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 96.8903 秒
+   └─ 平均单步推理极速         : 0.8971 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test4.state.gz --output /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/test4.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797510351.0854836
+INFO:ipal-iids:Training of Any combiner ended at 1797510351.0855045 (2.09808349609375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 37.3894 秒
+   └─ 平均单步推理极速         : 0.9442 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test5.state.gz --output /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/test5.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797510403.5698683
+INFO:ipal-iids:Training of Any combiner ended at 1797510403.5698867 (1.8358230590820312e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 81.9981 秒
+   └─ 平均单步推理极速         : 0.8874 毫秒/步
+=============================================
+
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/HAI/attacks.json --output /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/results.json /root/work/runs/sens5_threshold_factor_1.3/HAI/seed2/HAI.state.gz

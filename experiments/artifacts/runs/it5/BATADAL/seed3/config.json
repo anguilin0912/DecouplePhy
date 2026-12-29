@@ -1,0 +1,19 @@
+{
+  "ITransformer": {
+    "_type": "ITransformer",
+    "model-file": "./model",
+    "ignore": [],
+    "window_size": 12,
+    "d_model": 64,
+    "nhead": 4,
+    "layers": 2,
+    "ff": 128,
+    "epochs": 20,
+    "batch_size": 128,
+    "lr": 0.001,
+    "max_train_windows": 120000,
+    "threshold_quantile": 0.995,
+    "seed": 3,
+    "cpus": 1
+  }
+}

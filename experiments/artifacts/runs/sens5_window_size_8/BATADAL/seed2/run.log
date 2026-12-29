@@ -1,0 +1,81 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset03.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/sens5_window_size_8/BATADAL/seed2/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of DecouplePhy started at 1797494738.6834314
+INFO:ipal-iids:[DecouplePhy] Loading training data...
+INFO:ipal-iids:[DecouplePhy] Track 1: Mining physics with std_factor=1.0...
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+INFO:ipal-iids:[DecouplePhy] Track 2: Extracting Residual Subspace...
+INFO:ipal-iids:[DecouplePhy] Track 2: Training ST-Transformer on cuda...
+INFO:ipal-iids:Training of DecouplePhy ended at 1797494775.9837406 (37.30030918121338s)
+INFO:ipal-iids:Saved trained model of DecouplePhy to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797494776.0899093
+INFO:ipal-iids:Training of Any combiner ended at 1797494776.0899436 (3.4332275390625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 6.3813 秒
+2. 深度残差 (Track 2) 训练耗时 : 29.4723 秒
+3. 实时推理 (Live) 总计耗时    : 0.0000 秒
+   └─ 平均单步推理极速         : 0.0000 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/sens5_window_size_8/BATADAL/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset04.state.gz --output /root/work/runs/sens5_window_size_8/BATADAL/seed2/BATADAL_dataset04.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797494781.0432858
+INFO:ipal-iids:Training of Any combiner ended at 1797494781.0433095 (2.3603439331054688e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 3.8664 秒
+   └─ 平均单步推理极速         : 0.9259 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/sens5_window_size_8/BATADAL/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_test_dataset.state.gz --output /root/work/runs/sens5_window_size_8/BATADAL/seed2/BATADAL_test_dataset.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797494790.9932475
+INFO:ipal-iids:Training of Any combiner ended at 1797494790.9932706 (2.3126602172851562e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 2.0622 秒
+   └─ 平均单步推理极速         : 0.9877 毫秒/步
+=============================================
+
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/BATADAL/attacks.json --output /root/work/runs/sens5_window_size_8/BATADAL/seed2/results.json /root/work/runs/sens5_window_size_8/BATADAL/seed2/BATADAL.state.gz

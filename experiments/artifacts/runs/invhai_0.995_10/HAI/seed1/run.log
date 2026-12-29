@@ -1,0 +1,71 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/HAI/train1.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/invhai_0.995_10/HAI/seed1/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of InvariantRules started at 1797385704.4680426
+INFO:ipal-iids:[InvariantRules] trained in 9.2s thresholds median=0.1332
+INFO:ipal-iids:Training of InvariantRules ended at 1797385714.126337 (9.658294439315796s)
+INFO:ipal-iids:Saved trained model of InvariantRules to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797385714.1275136
+INFO:ipal-iids:Training of Any combiner ended at 1797385714.12753 (1.6450881958007812e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/invhai_0.995_10/HAI/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test1.state.gz --output /root/work/runs/invhai_0.995_10/HAI/seed1/test1.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS InvariantRules loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797385716.5229874
+INFO:ipal-iids:Training of Any combiner ended at 1797385716.5230463 (5.888938903808594e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/invhai_0.995_10/HAI/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test2.state.gz --output /root/work/runs/invhai_0.995_10/HAI/seed1/test2.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS InvariantRules loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797385728.1031532
+INFO:ipal-iids:Training of Any combiner ended at 1797385728.1031706 (1.7404556274414062e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/invhai_0.995_10/HAI/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test3.state.gz --output /root/work/runs/invhai_0.995_10/HAI/seed1/test3.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS InvariantRules loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797385755.822435
+INFO:ipal-iids:Training of Any combiner ended at 1797385755.8224509 (1.5974044799804688e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/invhai_0.995_10/HAI/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test4.state.gz --output /root/work/runs/invhai_0.995_10/HAI/seed1/test4.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS InvariantRules loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797385782.1427505
+INFO:ipal-iids:Training of Any combiner ended at 1797385782.142766 (1.5497207641601562e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/invhai_0.995_10/HAI/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test5.state.gz --output /root/work/runs/invhai_0.995_10/HAI/seed1/test5.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS InvariantRules loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797385792.743856
+INFO:ipal-iids:Training of Any combiner ended at 1797385792.7438722 (1.621246337890625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/HAI/attacks.json --output /root/work/runs/invhai_0.995_10/HAI/seed1/results.json /root/work/runs/invhai_0.995_10/HAI/seed1/HAI.state.gz

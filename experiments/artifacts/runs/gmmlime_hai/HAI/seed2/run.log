@@ -1,0 +1,71 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/HAI/train1.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/gmmlime_hai/HAI/seed2/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of GMMLime started at 1797393605.8699427
+INFO:ipal-iids:[GMMLime] trained in 6.2s threshold=33.8530
+INFO:ipal-iids:Training of GMMLime ended at 1797393612.4848595 (6.614916801452637s)
+INFO:ipal-iids:Saved trained model of GMMLime to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797393612.486177
+INFO:ipal-iids:Training of Any combiner ended at 1797393612.4862099 (3.2901763916015625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/gmmlime_hai/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test1.state.gz --output /root/work/runs/gmmlime_hai/HAI/seed2/test1.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS GMMLime loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797393614.609571
+INFO:ipal-iids:Training of Any combiner ended at 1797393614.6095877 (1.6689300537109375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/gmmlime_hai/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test2.state.gz --output /root/work/runs/gmmlime_hai/HAI/seed2/test2.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS GMMLime loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797393629.5091686
+INFO:ipal-iids:Training of Any combiner ended at 1797393629.5091953 (2.6702880859375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/gmmlime_hai/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test3.state.gz --output /root/work/runs/gmmlime_hai/HAI/seed2/test3.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS GMMLime loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797393668.9681618
+INFO:ipal-iids:Training of Any combiner ended at 1797393668.9681885 (2.6702880859375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/gmmlime_hai/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test4.state.gz --output /root/work/runs/gmmlime_hai/HAI/seed2/test4.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS GMMLime loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797393707.0538986
+INFO:ipal-iids:Training of Any combiner ended at 1797393707.0539198 (2.1219253540039062e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/gmmlime_hai/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test5.state.gz --output /root/work/runs/gmmlime_hai/HAI/seed2/test5.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS GMMLime loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797393721.8882802
+INFO:ipal-iids:Training of Any combiner ended at 1797393721.8883 (1.9788742065429688e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/HAI/attacks.json --output /root/work/runs/gmmlime_hai/HAI/seed2/results.json /root/work/runs/gmmlime_hai/HAI/seed2/HAI.state.gz

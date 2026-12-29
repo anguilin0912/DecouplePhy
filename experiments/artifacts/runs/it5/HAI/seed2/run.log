@@ -1,0 +1,71 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/HAI/train1.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/it5/HAI/seed2/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of ITransformer started at 1797382614.5221233
+INFO:ipal-iids:[ITransformer] trained in 156.6s threshold=737.7972
+INFO:ipal-iids:Training of ITransformer ended at 1797382771.5825243 (157.0604009628296s)
+INFO:ipal-iids:Saved trained model of ITransformer to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797382771.5891197
+INFO:ipal-iids:Training of Any combiner ended at 1797382771.5891523 (3.266334533691406e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/it5/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test1.state.gz --output /root/work/runs/it5/HAI/seed2/test1.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS ITransformer loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797382773.7646356
+INFO:ipal-iids:Training of Any combiner ended at 1797382773.7646527 (1.71661376953125e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/it5/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test2.state.gz --output /root/work/runs/it5/HAI/seed2/test2.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS ITransformer loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797382826.072346
+INFO:ipal-iids:Training of Any combiner ended at 1797382826.0723662 (2.0265579223632812e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/it5/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test3.state.gz --output /root/work/runs/it5/HAI/seed2/test3.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS ITransformer loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797382964.1183083
+INFO:ipal-iids:Training of Any combiner ended at 1797382964.1183276 (1.9311904907226562e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/it5/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test4.state.gz --output /root/work/runs/it5/HAI/seed2/test4.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS ITransformer loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797383090.4436626
+INFO:ipal-iids:Training of Any combiner ended at 1797383090.4436803 (1.7642974853515625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/it5/HAI/seed2/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test5.state.gz --output /root/work/runs/it5/HAI/seed2/test5.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS ITransformer loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797383137.7119186
+INFO:ipal-iids:Training of Any combiner ended at 1797383137.711937 (1.8358230590820312e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/HAI/attacks.json --output /root/work/runs/it5/HAI/seed2/results.json /root/work/runs/it5/HAI/seed2/HAI.state.gz

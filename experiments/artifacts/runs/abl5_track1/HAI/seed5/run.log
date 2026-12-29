@@ -1,0 +1,144 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/HAI/train1.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/abl5_track1/HAI/seed5/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of DecouplePhy started at 1797497156.5979993
+INFO:ipal-iids:[DecouplePhy] Loading training data...
+INFO:ipal-iids:[DecouplePhy] Track 1: Mining physics with std_factor=2.8...
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+INFO:ipal-iids:Training of DecouplePhy ended at 1797497545.3033464 (388.7053470611572s)
+INFO:ipal-iids:Saved trained model of DecouplePhy to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797497545.3058918
+INFO:ipal-iids:Training of Any combiner ended at 1797497545.3059123 (2.0503997802734375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 377.0299 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 0.0000 秒
+   └─ 平均单步推理极速         : 0.0000 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/abl5_track1/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test1.state.gz --output /root/work/runs/abl5_track1/HAI/seed5/test1.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797497549.8242905
+INFO:ipal-iids:Training of Any combiner ended at 1797497549.8243067 (1.621246337890625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 5.9574 秒
+   └─ 平均单步推理极速         : 0.1379 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/abl5_track1/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test2.state.gz --output /root/work/runs/abl5_track1/HAI/seed5/test2.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797497567.6898406
+INFO:ipal-iids:Training of Any combiner ended at 1797497567.6898563 (1.5735626220703125e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 16.6907 秒
+   └─ 平均单步推理极速         : 0.1405 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/abl5_track1/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test3.state.gz --output /root/work/runs/abl5_track1/HAI/seed5/test3.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797497612.443959
+INFO:ipal-iids:Training of Any combiner ended at 1797497612.4439754 (1.6450881958007812e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 15.3501 秒
+   └─ 平均单步推理极速         : 0.1421 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/abl5_track1/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test4.state.gz --output /root/work/runs/abl5_track1/HAI/seed5/test4.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797497653.8302062
+INFO:ipal-iids:Training of Any combiner ended at 1797497653.8302233 (1.71661376953125e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 6.0034 秒
+   └─ 平均单步推理极速         : 0.1516 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/abl5_track1/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test5.state.gz --output /root/work/runs/abl5_track1/HAI/seed5/test5.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797497671.6329181
+INFO:ipal-iids:Training of Any combiner ended at 1797497671.6329393 (2.1219253540039062e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 13.9242 秒
+   └─ 平均单步推理极速         : 0.1507 毫秒/步
+=============================================
+
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/HAI/attacks.json --output /root/work/runs/abl5_track1/HAI/seed5/results.json /root/work/runs/abl5_track1/HAI/seed5/HAI.state.gz

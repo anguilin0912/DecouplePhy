@@ -1,0 +1,182 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/HAI/train1.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/reps5/HAI/seed5/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of DecouplePhy started at 1797332717.717998
+INFO:ipal-iids:[DecouplePhy] Loading training data...
+INFO:ipal-iids:[DecouplePhy] Track 1: Mining physics with std_factor=2.8...
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+/root/work/DecouplePhy-main/code/ipal-ids-framework/ids/DecouplePhy/DecouplePhy.py:66: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+INFO:ipal-iids:[DecouplePhy] Track 2: Extracting Residual Subspace...
+INFO:ipal-iids:[DecouplePhy] Track 2: Training ST-Transformer on cuda...
+INFO:ipal-iids:Training of DecouplePhy ended at 1797333279.409146 (561.6911480426788s)
+INFO:ipal-iids:Saved trained model of DecouplePhy to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797333279.484369
+INFO:ipal-iids:Training of Any combiner ended at 1797333279.4843905 (2.1457672119140625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 120.3910 秒
+2. 深度残差 (Track 2) 训练耗时 : 400.3199 秒
+3. 实时推理 (Live) 总计耗时    : 0.0000 秒
+   └─ 平均单步推理极速         : 0.0000 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/reps5/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test1.state.gz --output /root/work/runs/reps5/HAI/seed5/test1.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797333282.601784
+INFO:ipal-iids:Training of Any combiner ended at 1797333282.6018093 (2.5272369384765625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 40.3898 秒
+   └─ 平均单步推理极速         : 0.9349 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/reps5/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test2.state.gz --output /root/work/runs/reps5/HAI/seed5/test2.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797333335.6137538
+INFO:ipal-iids:Training of Any combiner ended at 1797333335.6137707 (1.6927719116210938e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 110.1425 秒
+   └─ 平均单步推理极速         : 0.9271 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/reps5/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test3.state.gz --output /root/work/runs/reps5/HAI/seed5/test3.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797333477.659422
+INFO:ipal-iids:Training of Any combiner ended at 1797333477.6594384 (1.6450881958007812e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 100.6423 秒
+   └─ 平均单步推理极速         : 0.9319 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/reps5/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test4.state.gz --output /root/work/runs/reps5/HAI/seed5/test4.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797333607.444747
+INFO:ipal-iids:Training of Any combiner ended at 1797333607.4447653 (1.8358230590820312e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 36.8695 秒
+   └─ 平均单步推理极速         : 0.9310 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/reps5/HAI/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/HAI/test5.state.gz --output /root/work/runs/reps5/HAI/seed5/test5.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797333655.9976118
+INFO:ipal-iids:Training of Any combiner ended at 1797333655.997629 (1.71661376953125e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 85.1576 秒
+   └─ 平均单步推理极速         : 0.9216 毫秒/步
+=============================================
+
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/HAI/attacks.json --output /root/work/runs/reps5/HAI/seed5/results.json /root/work/runs/reps5/HAI/seed5/HAI.state.gz

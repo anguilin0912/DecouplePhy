@@ -1,0 +1,32 @@
+# Python caches / local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.idea/
+.pytest_cache/
+
+# Datasets (download separately; see datasets/README.md)
+datasets/*/
+datasets/*.gz
+datasets/**/*.state.gz
+datasets/**/*.csv
+
+# Large run artifacts not needed for GitHub
+experiments/runs/**/model
+experiments/runs/**/*.state.gz
+experiments/runs/**/*.out.gz
+*.model
+*.state.gz
+*.out.gz
+# Bare raw dumps (e.g. experiments/artifacts/runs/.../out.gz)
+out.gz
+state.gz
+
+# Local outputs
+output/
+/runs/
+*.tar.gz
+~$*

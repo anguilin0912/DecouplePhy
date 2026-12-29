@@ -1,0 +1,38 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset03.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/it5/BATADAL/seed4/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of ITransformer started at 1797382540.2581491
+INFO:ipal-iids:[ITransformer] trained in 22.9s threshold=24.9587
+INFO:ipal-iids:Training of ITransformer ended at 1797382563.1950479 (22.936898708343506s)
+INFO:ipal-iids:Saved trained model of ITransformer to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797382563.1999917
+INFO:ipal-iids:Training of Any combiner ended at 1797382563.2000074 (1.5735626220703125e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/it5/BATADAL/seed4/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset04.state.gz --output /root/work/runs/it5/BATADAL/seed4/BATADAL_dataset04.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS ITransformer loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797382565.3693666
+INFO:ipal-iids:Training of Any combiner ended at 1797382565.3693852 (1.8596649169921875e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/it5/BATADAL/seed4/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_test_dataset.state.gz --output /root/work/runs/it5/BATADAL/seed4/BATADAL_test_dataset.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS ITransformer loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797382571.0879023
+INFO:ipal-iids:Training of Any combiner ended at 1797382571.0879211 (1.8835067749023438e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/BATADAL/attacks.json --output /root/work/runs/it5/BATADAL/seed4/results.json /root/work/runs/it5/BATADAL/seed4/BATADAL.state.gz

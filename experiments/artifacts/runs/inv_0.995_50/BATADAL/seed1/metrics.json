@@ -1,0 +1,11 @@
+{
+  "Precision": 0,
+  "Recall": 0.0,
+  "F1": 0,
+  "eTaP": 0,
+  "eTaR": 0,
+  "eTaF1": 0,
+  "Scenario-Recall": 0.0,
+  "train_seconds": 2.3098576068878174,
+  "total_seconds": 8.824931859970093
+}

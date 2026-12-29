@@ -1,0 +1,79 @@
+
+$ C:\Users\Alin\AppData\Local\Programs\Python\Python313\python.exe D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\run_iids_local.py --log info --retrain --config D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\local_runs\sens\std_factor_1.25\seed1\config.json --train.state D:\论文复现\GeCos\code-and-results\datasets\BATADAL\BATADAL_dataset03.state.gz
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of DecouplePhy started at 1797829266.2117035
+INFO:ipal-iids:[DecouplePhy] Loading training data...
+INFO:ipal-iids:[DecouplePhy] Track 1: Mining physics with std_factor=1.25...
+D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\DecouplePhy-main\code\ipal-ids-framework\ids\DecouplePhy\DecouplePhy.py:72: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\DecouplePhy-main\code\ipal-ids-framework\ids\DecouplePhy\DecouplePhy.py:72: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\DecouplePhy-main\code\ipal-ids-framework\ids\DecouplePhy\DecouplePhy.py:72: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\DecouplePhy-main\code\ipal-ids-framework\ids\DecouplePhy\DecouplePhy.py:72: OptimizeWarning: Covariance of the parameters could not be estimated
+  potp, _ = curve_fit(equation.calc, x_train, y_train, p0=equation.default_parameters(combination))
+INFO:ipal-iids:[DecouplePhy] Track 2: Extracting Residual Subspace...
+INFO:ipal-iids:[DecouplePhy] Track 2: Training ST-Transformer on cpu...
+INFO:ipal-iids:Training of DecouplePhy ended at 1797829374.215946 (108.00424242019653s)
+INFO:ipal-iids:Saved trained model of DecouplePhy to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797829374.2563415
+INFO:ipal-iids:Training of Any combiner ended at 1797829374.2563698 (2.8371810913085938e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 17.9737 秒
+2. 深度残差 (Track 2) 训练耗时 : 88.9140 秒
+3. 实时推理 (Live) 总计耗时    : 0.0000 秒
+   └─ 平均单步推理极速         : 0.0000 毫秒/步
+=============================================
+
+
+$ C:\Users\Alin\AppData\Local\Programs\Python\Python313\python.exe D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\run_iids_local.py --log info --config D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\local_runs\sens\std_factor_1.25\seed1\config.json --live.state D:\论文复现\GeCos\code-and-results\datasets\BATADAL\BATADAL_dataset04.state.gz --output D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\local_runs\sens\std_factor_1.25\seed1\BATADAL_dataset04.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797829378.2592573
+INFO:ipal-iids:Training of Any combiner ended at 1797829378.2592788 (2.1457672119140625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 2.6350 秒
+   └─ 平均单步推理极速         : 0.6310 毫秒/步
+=============================================
+
+
+$ C:\Users\Alin\AppData\Local\Programs\Python\Python313\python.exe D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\run_iids_local.py --log info --config D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\local_runs\sens\std_factor_1.25\seed1\config.json --live.state D:\论文复现\GeCos\code-and-results\datasets\BATADAL\BATADAL_test_dataset.state.gz --output D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\local_runs\sens\std_factor_1.25\seed1\BATADAL_test_dataset.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797829385.4291809
+INFO:ipal-iids:Training of Any combiner ended at 1797829385.4292014 (2.0503997802734375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 1.4471 秒
+   └─ 平均单步推理极速         : 0.6930 毫秒/步
+=============================================
+
+
+$ C:\Users\Alin\AppData\Local\Programs\Python\Python313\python.exe -c from evaluate import evaluate; evaluate.main() --attacks D:\论文复现\GeCos\code-and-results\datasets\BATADAL\attacks.json --output D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\local_runs\sens\std_factor_1.25\seed1\results.json D:\论文复现\论文\卫视兄开过后\论文\论文\卫视兄开过后\投b会被拒绝后\计算机工程\_rev3\local_runs\sens\std_factor_1.25\seed1\BATADAL.state.gz

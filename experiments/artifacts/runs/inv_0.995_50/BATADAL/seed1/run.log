@@ -1,0 +1,39 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset03.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/inv_0.995_50/BATADAL/seed1/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of InvariantRules started at 1797385421.2446094
+INFO:ipal-iids:[InvariantRules] trained in 0.3s thresholds median=0.0596
+INFO:ipal-iids:Training of InvariantRules ended at 1797385421.534743 (0.2901337146759033s)
+INFO:ipal-iids:Saved trained model of InvariantRules to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797385421.535819
+INFO:ipal-iids:Training of Any combiner ended at 1797385421.5358357 (1.6689300537109375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/inv_0.995_50/BATADAL/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset04.state.gz --output /root/work/runs/inv_0.995_50/BATADAL/seed1/BATADAL_dataset04.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS InvariantRules loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797385423.5111654
+INFO:ipal-iids:Training of Any combiner ended at 1797385423.5111995 (3.409385681152344e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/inv_0.995_50/BATADAL/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_test_dataset.state.gz --output /root/work/runs/inv_0.995_50/BATADAL/seed1/BATADAL_test_dataset.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS InvariantRules loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797385426.0776587
+INFO:ipal-iids:Training of Any combiner ended at 1797385426.077675 (1.6450881958007812e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/BATADAL/attacks.json --output /root/work/runs/inv_0.995_50/BATADAL/seed1/results.json /root/work/runs/inv_0.995_50/BATADAL/seed1/BATADAL.state.gz
+WARNING:ipal-evaluate: MCC is undefined

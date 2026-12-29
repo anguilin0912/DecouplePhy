@@ -1,0 +1,27 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/SWaT/SWaT_Dataset_Normal_v1.state.gz | tail -n +80000 | ipal-iids --log info --retrain --config /root/work/runs/pcgat10/SWaT/seed1/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of PCGAT started at 1797358491.7522469
+INFO:ipal-iids:[PCGAT] trained in 1619.5s threshold=3165.0789
+INFO:ipal-iids:Training of PCGAT ended at 1797360111.834645 (1620.0823981761932s)
+INFO:ipal-iids:Saved trained model of PCGAT to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797360111.8423772
+INFO:ipal-iids:Training of Any combiner ended at 1797360111.8423944 (1.71661376953125e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/pcgat10/SWaT/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/SWaT/SWaT_Dataset_Attack_v0.state.gz --output /root/work/runs/pcgat10/SWaT/seed1/SWaT_Dataset_Attack_v0.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS PCGAT loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797360113.9663076
+INFO:ipal-iids:Training of Any combiner ended at 1797360113.9663258 (1.811981201171875e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/SWaT/attacks.json --output /root/work/runs/pcgat10/SWaT/seed1/results.json /root/work/runs/pcgat10/SWaT/seed1/SWaT.state.gz

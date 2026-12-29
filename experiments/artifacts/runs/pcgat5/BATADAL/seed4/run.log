@@ -1,0 +1,38 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset03.state.gz | tail -n +0 | ipal-iids --log info --retrain --config /root/work/runs/pcgat5/BATADAL/seed4/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of PCGAT started at 1797400296.372952
+INFO:ipal-iids:[PCGAT] trained in 1245.0s threshold=15.7696
+INFO:ipal-iids:Training of PCGAT ended at 1797401541.4011972 (1245.0282452106476s)
+INFO:ipal-iids:Saved trained model of PCGAT to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797401541.4075556
+INFO:ipal-iids:Training of Any combiner ended at 1797401541.407581 (2.5510787963867188e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/pcgat5/BATADAL/seed4/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_dataset04.state.gz --output /root/work/runs/pcgat5/BATADAL/seed4/BATADAL_dataset04.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS PCGAT loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797401544.280058
+INFO:ipal-iids:Training of Any combiner ended at 1797401544.2800756 (1.7642974853515625e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/pcgat5/BATADAL/seed4/config.json --live.state /root/work/DecouplePhy-main/datasets/BATADAL/BATADAL_test_dataset.state.gz --output /root/work/runs/pcgat5/BATADAL/seed4/BATADAL_test_dataset.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS PCGAT loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797401555.5054626
+INFO:ipal-iids:Training of Any combiner ended at 1797401555.5054908 (2.8133392333984375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/BATADAL/attacks.json --output /root/work/runs/pcgat5/BATADAL/seed4/results.json /root/work/runs/pcgat5/BATADAL/seed4/BATADAL.state.gz

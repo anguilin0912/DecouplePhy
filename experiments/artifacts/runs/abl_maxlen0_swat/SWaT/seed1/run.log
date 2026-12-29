@@ -1,0 +1,50 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/SWaT/SWaT_Dataset_Normal_v1.state.gz | tail -n +80000 | ipal-iids --log info --retrain --config /root/work/runs/abl_maxlen0_swat/SWaT/seed1/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of DecouplePhy started at 1797352482.9635913
+INFO:ipal-iids:[DecouplePhy] Loading training data...
+INFO:ipal-iids:[DecouplePhy] Track 1: Mining physics with std_factor=1.5...
+INFO:ipal-iids:[DecouplePhy] Track 2: Extracting Residual Subspace...
+INFO:ipal-iids:[DecouplePhy] Track 2: Training ST-Transformer on cuda...
+INFO:ipal-iids:Training of DecouplePhy ended at 1797353201.887638 (718.924046754837s)
+INFO:ipal-iids:Saved trained model of DecouplePhy to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797353201.954745
+INFO:ipal-iids:Training of Any combiner ended at 1797353201.9547746 (2.956390380859375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 2.9941 秒
+2. 深度残差 (Track 2) 训练耗时 : 667.3653 秒
+3. 实时推理 (Live) 总计耗时    : 0.0000 秒
+   └─ 平均单步推理极速         : 0.0000 毫秒/步
+=============================================
+
+
+$ ipal-iids --log info --config /root/work/runs/abl_maxlen0_swat/SWaT/seed1/config.json --live.state /root/work/DecouplePhy-main/datasets/SWaT/SWaT_Dataset_Attack_v0.state.gz --output /root/work/runs/abl_maxlen0_swat/SWaT/seed1/SWaT_Dataset_Attack_v0.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS DecouplePhy loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797353205.1727984
+INFO:ipal-iids:Training of Any combiner ended at 1797353205.1728144 (1.5974044799804688e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+[DecouplePhy] 运行耗时及效能评估报告
+=============================================
+1. 物理轨道 (Track 1) 训练耗时 : 0.0000 秒
+2. 深度残差 (Track 2) 训练耗时 : 0.0000 秒
+3. 实时推理 (Live) 总计耗时    : 371.8384 秒
+   └─ 平均单步推理极速         : 0.8263 毫秒/步
+=============================================
+
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/SWaT/attacks.json --output /root/work/runs/abl_maxlen0_swat/SWaT/seed1/results.json /root/work/runs/abl_maxlen0_swat/SWaT/seed1/SWaT.state.gz

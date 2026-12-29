@@ -1,0 +1,11 @@
+﻿order,method,year,venue,ref
+1,GDN,2021,AAAI Conference on Artificial Intelligence,[21]
+2,SIMPLE,2022,European Symposium on Research in Computer Security (ESORICS),[17]
+3,SAIN,2024,USENIX Security Symposium,[18]
+4,iTransformer,2024,International Conference on Learning Representations (ICLR),[22]
+5,GeCo,2025,USENIX Security Symposium,[20]
+6,Invariant Rules,2025,International Conference on Networking and Network Applications (NaNA),[24]
+7,LSTM-AE+OCSVM,2025,Cyber Awareness and Research Symposium (CARS),[25]
+8,PCGAT,2025,Actuators,[23]
+9,GMM-Lime,2026,International Conference on Human Centric Artificial Intelligence (ICHCAI),[29]
+10,DecouplePhy,2026,本文方法,-

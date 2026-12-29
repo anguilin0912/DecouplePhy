@@ -1,0 +1,4 @@
+dataset,K0_F1_mean,K0_F1_std,K0_eTaF1_mean,K0_eTaF1_std,K1_F1_mean,K1_F1_std,K1_eTaF1_mean,K1_eTaF1_std,K2_F1_mean,K2_F1_std,K2_eTaF1_mean,K2_eTaF1_std
+BATADAL,88.08,0.56,90.83,0.39,84.51,1.64,88.77,1.71,86.76,0.47,89.19,0.49
+HAI,70.56,0.00,76.65,0.00,74.81,0.11,76.53,0.60,,,,
+SWaT,77.48,0.00,58.36,0.00,83.30,0.03,68.37,0.97,,,,

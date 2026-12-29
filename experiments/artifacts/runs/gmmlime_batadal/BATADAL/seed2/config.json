@@ -1,0 +1,13 @@
+{
+  "GMMLime": {
+    "_type": "GMMLime",
+    "model-file": "./model",
+    "ignore": [],
+    "top_k": 15,
+    "n_components": 15,
+    "threshold_quantile": 0.9,
+    "max_fit_samples": 20000,
+    "seed": 2,
+    "cpus": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "InvariantRules": {
+    "_type": "InvariantRules",
+    "model-file": "./model",
+    "ignore": [],
+    "alpha": 1.0,
+    "fit_samples": 20000,
+    "threshold_quantile": 0.999,
+    "min_violations": 15,
+    "seed": 3,
+    "cpus": 1
+  }
+}

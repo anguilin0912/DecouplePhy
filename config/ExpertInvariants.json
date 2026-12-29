@@ -1,0 +1,7 @@
+{
+  "ExpertInvariants": {
+    "_type": "ExpertInvariants",
+    "model-file": "./model",
+    "cpus": 1
+  }
+}

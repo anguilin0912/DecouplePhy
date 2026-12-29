@@ -1,0 +1,27 @@
+
+$ zcat /root/work/DecouplePhy-main/datasets/SWaT/SWaT_Dataset_Normal_v1.state.gz | tail -n +80000 | ipal-iids --log info --retrain --config /root/work/runs/gmmlime_swat/SWaT/seed5/config.json --train.state -
+INFO:ipal-iids:Retraining models
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:Training of GMMLime started at 1797394835.3597026
+INFO:ipal-iids:[GMMLime] trained in 8.2s threshold=43.6799
+INFO:ipal-iids:Training of GMMLime ended at 1797394844.1790402 (8.819337606430054s)
+INFO:ipal-iids:Saved trained model of GMMLime to file.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Training of Any combiner started at 1797394844.1801698
+INFO:ipal-iids:Training of Any combiner ended at 1797394844.1802034 (3.361701965332031e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-iids --log info --config /root/work/runs/gmmlime_swat/SWaT/seed5/config.json --live.state /root/work/DecouplePhy-main/datasets/SWaT/SWaT_Dataset_Attack_v0.state.gz --output /root/work/runs/gmmlime_swat/SWaT/seed5/SWaT_Dataset_Attack_v0.state.gz.out.gz
+WARNING:ipal-iids:No combiner defined. Using default Any combiner!
+INFO:ipal-iids:Start IDS training...
+INFO:ipal-iids:IDS GMMLime loaded a saved model successfully.
+INFO:ipal-iids:Start Combiner training...
+INFO:ipal-iids:Model of combiner does not need to be loaded.
+INFO:ipal-iids:Training of Any combiner started at 1797394846.3452072
+INFO:ipal-iids:Training of Any combiner ended at 1797394846.345224 (1.6689300537109375e-05s)
+INFO:ipal-iids:Model of combiner does not need to be saved.
+INFO:ipal-iids:Start IDS live...
+
+$ ipal-evaluate --attacks /root/work/DecouplePhy-main/datasets/SWaT/attacks.json --output /root/work/runs/gmmlime_swat/SWaT/seed5/results.json /root/work/runs/gmmlime_swat/SWaT/seed5/SWaT.state.gz

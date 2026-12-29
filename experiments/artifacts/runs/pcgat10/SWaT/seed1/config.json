@@ -1,0 +1,17 @@
+{
+  "PCGAT": {
+    "_type": "PCGAT",
+    "model-file": "./model",
+    "ignore": [],
+    "dataset_name": "SWaT",
+    "window_size": 5,
+    "embed_dim": 32,
+    "epochs": 10,
+    "batch_size": 256,
+    "lr": 0.005,
+    "max_train_windows": 60000,
+    "threshold_quantile": 0.995,
+    "seed": 1,
+    "cpus": 1
+  }
+}

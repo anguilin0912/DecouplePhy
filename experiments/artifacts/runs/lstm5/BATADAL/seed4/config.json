@@ -1,0 +1,19 @@
+{
+  "LSTMAEOCSVM": {
+    "_type": "LSTMAEOCSVM",
+    "model-file": "./model",
+    "ignore": [],
+    "window_size": 30,
+    "hidden_dim": 64,
+    "latent_dim": 32,
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.001,
+    "nu": 0.05,
+    "gamma": 0.1,
+    "subsample": 10000,
+    "threshold_quantile": 0.995,
+    "seed": 4,
+    "cpus": 1
+  }
+}

@@ -1,0 +1,6 @@
+﻿dataset,attack_id,attack_type,full_first_alarm_s,track1_first_alarm_s,advance_s,advance_ks
+BATADAL,6,F_PU7 泵速篡改,10800,14400,3600,3.6
+BATADAL,8,L_T3 传感器欺骗,0,25200,25200,25.2
+BATADAL,9,L_T2 传感器欺骗,0,7200,7200,7.2
+BATADAL,12,F_PU3 执行器操纵,0,57600,57600,57.6
+BATADAL,13,L_T7 传感器欺骗,0,28800,28800,28.8

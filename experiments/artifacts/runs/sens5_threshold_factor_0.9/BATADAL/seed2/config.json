@@ -1,0 +1,17 @@
+{
+  "DecouplePhy": {
+    "_type": "DecouplePhy",
+    "model-file": "./model",
+    "ignore": [
+      "P_J280"
+    ],
+    "max_formel_length": 1,
+    "threshold_factor": 0.9,
+    "cusum_factor": 3,
+    "cpus": 2,
+    "std_factor": 1.0,
+    "dl_multiplier": 0.99,
+    "debounce": 1,
+    "seed": 2
+  }
+}
